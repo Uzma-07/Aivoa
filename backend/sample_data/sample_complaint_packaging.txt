@@ -1,0 +1,19 @@
+Complaint Source: Customer Portal
+Customer Name: Vantage Biosciences Ltd.
+Product Name: Atorvastatin Calcium Tablets
+Product Strength/Grade: 20mg FDF
+Batch/Lot Number: ATV-2026-1122
+Manufacturing Date: 2026-05-10
+Expiry Date: 2028-04-30
+Quantity Affected: 5,000 units
+Complaint Type: Packaging Defect
+Complaint Date: 2026-07-18
+
+Detailed Complaint Description:
+Upon receipt of the shipment, our warehouse team identified that approximately 5,000 blister
+strips had improperly sealed cavities, with several tablets found loose inside the outer carton
+instead of remaining sealed within the blister pockets. Foil backing appeared to be
+inconsistently heat-sealed on the affected strips. No product quality issue (potency, appearance)
+was noted for the tablets themselves, only the packaging seal integrity. Requesting root cause
+analysis of the blister sealing process for this batch and confirmation that the rest of the lot
+is unaffected.

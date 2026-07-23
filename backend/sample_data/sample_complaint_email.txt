@@ -1,0 +1,35 @@
+From: procurement@mediglobe-pharma.com
+To: quality.complaints@aivoa-api.com
+Subject: Complaint - Discoloration observed in Metformin HCl API Batch MET-2026-0417
+
+Date: 2026-07-15
+
+Dear Quality Team,
+
+We are writing to formally report a quality complaint regarding a recent shipment of
+Metformin Hydrochloride API (Grade: USP, 99.8% purity) received from your Hyderabad facility.
+
+Batch/Lot Number: MET-2026-0417
+Manufacturing Date: 2026-03-02
+Expiry Date: 2028-02-28
+Quantity Affected: 150 kg (out of a 500 kg shipment)
+
+During incoming quality inspection at our facility, our QC team observed a slight yellow
+discoloration in approximately 150 kg of the received material, compared to the expected
+white to off-white crystalline powder described in the Certificate of Analysis. Initial visual
+inspection also noted minor clumping in a portion of the affected drums.
+
+This is a significant concern for us as the material is intended for use in a finished dosage
+form (500mg tablets) currently in production planning, and we cannot proceed with the affected
+lot until this is resolved. We request an urgent investigation into the root cause and would
+appreciate replacement material or a corrective action plan at the earliest.
+
+Please treat this as a high priority matter given the potential impact on our production
+schedule and patient supply commitments.
+
+Regards,
+Ananya Rao
+Quality Assurance Manager
+MediGlobe Pharma Pvt. Ltd.
+procurement@mediglobe-pharma.com
++91-98765-43210
